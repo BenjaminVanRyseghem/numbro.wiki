@@ -22,42 +22,26 @@ bower register numbro git://github.com/foretagsplatsen/numbro.git
 # now all semver tags pushed to github will be found by bower
 ```
 
-# Publishing
+# Publishing A New Version
 
-Our publish task is really just some thin wrapping around https://github.com/geddski/grunt-release 
-to allow for confirmation before publishing.
+1. First, increment either the major, minor, or patch version as [semantically correct](http://semver.org/) by the changes made since the last release. There is a grunt task to increase the version of all the relevant files.
 
-**Patch Release:**
-```sh
-grunt publish
-```
-or
-```sh
-grunt publish:patch
-```
+  ```sh
+  # to increase the patch version number
+  grunt bump:patch
+  
+  # to increase the minor version number
+  grunt bump:minor
+  
+  # to increase the minor version number
+  grunt bump:major
+  
+  #... for more options see https://github.com/vojtajina/grunt-bump
+  ```
+1. Update the changelog. Add an entry for the new version.
+1. Make a commit with version number and changelog changes with the message "Release X"
+1. Push the new version as a tag to github/npm. There's a grunt task for this.
 
-**Minor Release:**
-```sh
-grunt publish:minor
-```
-
-**Major Release:**
-```sh
-grunt publish:major
-```
-
-**Pre-release**
-```sh
-grunt publish:prerelease
-```
-`prerelease` will just update the number after `MAJOR.MINOR.PATCH` (eg: `1.0.0-1`)
-
-### Releasing Unstable/Beta Versions
-Sometimes it is useful to publish an 'unstable' or 'beta' version to `npm`, while leaving your last
-stable release as the default that gets installed on an `npm install`.  You can enable this flag by 
-passing the CLI arg:
-
-
-```sh
-grunt publish --npmtag canary
-```
+  ```sh
+  grunt publish
+  ```
