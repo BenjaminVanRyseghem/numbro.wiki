@@ -38,10 +38,13 @@ bower register numbro git://github.com/foretagsplatsen/numbro.git
   
   #... for more options see https://github.com/vojtajina/grunt-bump
   ```
-1. Update the changelog. Add an entry for the new version.
+1. Update the changelog. Add an entry for the new version. Add a line for each change and thank the contributor(s).
 1. Make a commit with version number and changelog changes with the message "Release X"
 1. Push the new version as a tag to github/npm. There's a grunt task for this.
 
   ```sh
   grunt publish
   ```
+
+1. Update the webpage. Only a `bower update` should be necessary. But if file structure changed, ensure that the installation steps are still correct
+1. Update the cdnjs url according to the [documentation](https://github.com/cdnjs/cdnjs#adding-a-new-or-updating-an-existing-library)
