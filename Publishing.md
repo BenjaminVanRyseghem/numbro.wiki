@@ -39,6 +39,7 @@ bower register numbro git://github.com/foretagsplatsen/numbro.git
   #... for more options see https://github.com/vojtajina/grunt-bump
   ```
 1. Update the changelog. Add an entry for the new version. Add a line for each change and thank the contributor(s).
+1. Run `grunt build` to generate the dist files.
 1. Make a commit with version number and changelog changes with the message "Release X"
 1. Push the new version as a tag to github/npm. There's a grunt task for this.
 
