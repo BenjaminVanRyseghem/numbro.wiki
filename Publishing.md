@@ -47,5 +47,6 @@ bower register numbro git://github.com/foretagsplatsen/numbro.git
   grunt publish
   ```
 
+1. Merge `develop` into `master`
 1. Update the webpage. Only a `bower update` should be necessary. But if file structure changed, ensure that the installation steps are still correct
 1. Update the cdnjs url according to the [documentation](https://github.com/cdnjs/cdnjs#adding-a-new-or-updating-an-existing-library)
