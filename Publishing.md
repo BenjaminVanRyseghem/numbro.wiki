@@ -24,7 +24,8 @@ bower register numbro git://github.com/foretagsplatsen/numbro.git
 
 # Publishing A New Version
 
-1. First, increment either the major, minor, or patch version as [semantically correct](http://semver.org/) by the changes made since the last release. There is a grunt task to increase the version of all the relevant files.
+1. First, `git checkout develop && git pull origin develop`
+1. Then, increment either the major, minor, or patch version as [semantically correct](http://semver.org/) by the changes made since the last release. There is a grunt task to increase the version of all the relevant files.
 
   ```sh
   # to increase the patch version number
