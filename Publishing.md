@@ -18,7 +18,7 @@ npm adduser
 ```sh
 npm install -g bower
 cd path/to/project
-bower register numbro git://github.com/foretagsplatsen/numbro.git
+bower register numbro git://github.com/BenjaminVanRyseghem/numbro.git
 # now all semver tags pushed to github will be found by bower
 ```
 
