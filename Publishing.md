@@ -29,23 +29,23 @@ bower register numbro git://github.com/BenjaminVanRyseghem/numbro.git
 
   ```sh
   # to increase the patch version number
-  grunt bump:patch
+  gulp bump:patch
   
   # to increase the minor version number
-  grunt bump:minor
+  gulp bump:minor
   
   # to increase the minor version number
-  grunt bump:major
+  gulp bump:major
   
-  #... for more options see https://github.com/vojtajina/grunt-bump
+  #... for more options see https://github.com/stevelacy/gulp-bump
   ```
 1. Update the changelog. Add an entry for the new version. Add a line for each change and thank the contributor(s).
-1. Run `grunt build` to generate the dist files.
-1. Make a commit with version number and changelog changes with the message "Release X"
-1. Push the new version as a tag to github/npm. There's a grunt task for this.
+1. Run `gulp build` to generate the dist files.
+1. Make a commit with version number and changelog changes with the message "Release X.X.X"
+1. Push the new version as a tag to github/npm. There's a npm script for this.
 
   ```sh
-  grunt publish
+  npm publish
   ```
 
 1. Merge `develop` into `master`: `git push --force-with-lease origin develop:master`
