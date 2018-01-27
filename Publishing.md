@@ -40,7 +40,7 @@ bower register numbro git://github.com/BenjaminVanRyseghem/numbro.git
   #... for more options see https://github.com/stevelacy/gulp-bump
   ```
 1. Update the changelog. Add an entry for the new version. Add a line for each change and thank the contributor(s).
-1. Run `gulp build` to generate the dist files.
+1. Run `npm install` to generate the dist files.
 1. Make a commit with version number and changelog changes with the message "Release X.X.X"
 1. Push the new version as a tag to github/npm. There's a npm script for this.
 
