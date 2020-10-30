@@ -49,6 +49,8 @@ bower register numbro git://github.com/BenjaminVanRyseghem/numbro.git
   ```
 
 1. Merge `develop` into `master`: `git push --force-with-lease origin develop:master`
+1. Push tag: `git push --tags`
 1. Update the webpage. Only a `npm add numbro` should be necessary. But if file structure changed, ensure that the installation steps are still correct
 1. Write a news post for the website
 1. Update the cdnjs url according to the [documentation](https://github.com/cdnjs/cdnjs#adding-a-new-or-updating-an-existing-library)
+1. Mark tag as release on Github
