@@ -29,13 +29,13 @@ bower register numbro git://github.com/BenjaminVanRyseghem/numbro.git
 
   ```sh
   # to increase the patch version number
-  gulp bump:patch
+  npm run bump:patch
   
   # to increase the minor version number
-  gulp bump:minor
+  npm run bump:minor
   
   # to increase the minor version number
-  gulp bump:major
+  npm run bump:major
   
   #... for more options see https://github.com/stevelacy/gulp-bump
   ```
